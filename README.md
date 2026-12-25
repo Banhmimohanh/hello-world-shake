@@ -20,3 +20,8 @@ npx serve .
 
 - `index.html` — trang Hello World với CSS nhúng.
 - `README.md` — tài liệu này.
+
+## Đóng góp
+
+1. Tạo nhánh mới từ `master`.
+2. Chỉnh sửa và mở pull request mô tả rõ thay đổi.
